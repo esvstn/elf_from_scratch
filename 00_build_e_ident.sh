@@ -9,7 +9,7 @@ EI_CLASS="02"                   # ELF64
 # Offset 0x05 (Data Encoding)
 EI_DATA="01"                    # Little-endian
 
-# Offset 0x06 (ELF Version) 
+# Offset 0x06 (ELF Version)
 EI_VERSION="01"                 # There is only one version currently
 
 # Offset 0x07 (OS ABI)
