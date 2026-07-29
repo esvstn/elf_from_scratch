@@ -31,4 +31,4 @@ $EI_ABIVERSION \
 $EI_PAD"
 
 # Write to file
-printf "%s\n" "$E_IDENT" | tee /dev/tty | xxd -r -p > e_ident.bin
+printf "%s\n" "$E_IDENT"  > e_ident.hex
